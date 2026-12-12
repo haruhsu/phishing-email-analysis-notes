@@ -22,7 +22,7 @@ This repository contains my personal study notes and investigation workflow from
 
 ## Document
 
-📄 [Phishing Email Analysis – Section 1–5 Notes](Phishing Email Analysis (LetsDefend).pdf)
+📄 [Phishing Email Analysis – Section 1–5 Notes]([Phishing Email Analysis (LetsDefend).pdf](https://github.com/haruhsu/phishing-email-analysis-notes/blob/7954c019afedd82cf88e72a2fa2befa28e02685aa324eac5ffb7b13e7ed20ca7/Phishing%20Email%20Analysis%20(LetsDefend).pdf))
 
 ## Disclaimer
 
